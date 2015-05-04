@@ -1,1 +1,2 @@
-***
+## About ResearchOp
+ResearchOp holds the ID of the user, the department, the institution, and researchOp. It also holds all information that will be necessary for the student to understand what the research opportunity actually is.
