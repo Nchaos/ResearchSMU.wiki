@@ -1,5 +1,7 @@
 ## Table of Contents
 
-[**User**](https://github.com/Nchaos/ResearchSMU/wiki/User)
+[**Applicants**](https://github.com/Nchaos/ResearchSMU/wiki/Applicants)
 
 [**ResearchOp**](https://github.com/Nchaos/ResearchSMU/wiki/ResearchOp)
+
+[**User**](https://github.com/Nchaos/ResearchSMU/wiki/User)
