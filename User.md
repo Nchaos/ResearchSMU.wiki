@@ -1,1 +1,1 @@
-***
+User holds the ID of the user as well as the information needed to apply to an opportunity other than a resume.  It also holds the type of user they are (Student, Faculty, Admin).
