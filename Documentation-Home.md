@@ -1,4 +1,4 @@
-## Table of Contents
+# Table of Contents
 
 ### Click the links to find specific documentation.
 
