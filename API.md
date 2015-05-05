@@ -1,4 +1,4 @@
-## About API
+# About API
 
 Holds all of the PHP code that the website uses including the APIs we integrated (linkedIn and GroupMe) as well as the datatables wrap. Most of our code is located in index.php.
 
