@@ -1,5 +1,5 @@
 ### Welcome to the ResearchSMU wiki!
-Check out our [Android App](https://www.google.com)!
+Check out our [Android App](https://github.com/Nchaos/ResearchSMU-droid)!
 
 Documentation can be found [here](https://github.com/Nchaos/ResearchSMU/wiki/Documentation-Home)!
 
